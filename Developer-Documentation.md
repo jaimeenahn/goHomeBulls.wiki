@@ -1,4 +1,4 @@
-Our project name is goHomeBulls which is the game that push the bulls to specific destinations. We have a man(user's character) and the man would push the bulls to the targets. So far, the game character can move wherever in the maps we created with pushing bulls. We also have some destinations within the maps.
+Our project name is goHomeBulls which is the game that push the bulls to specific destinations. We have a man(user's character) and the man would push the bulls to the targets. So far, the game character can move wherever in the maps we created with pushing bulls. We also have some destinations within the maps. When bulls get the destination, the image of bulls will be changed. 
 
 Most of our variable names are obvious, in other words, you can understand easily by their names.
 The thing you might know about this is variables on maps.js which are represented by numbers(MAP_CODE) instead of names.
