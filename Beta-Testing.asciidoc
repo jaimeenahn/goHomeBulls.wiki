@@ -1,8 +1,8 @@
 1. 
-As a player who wants to play game, I will press “s" to start the game and press "r" anytime when the game is running to reset it if I cannot move anymore. This lets me go to the initial set-up of the most recent stage. 
+As a player who wants to play game, I will press "S" to start the game. To reset the stage(game level) simply just press "R" when the game is running. This lets me go to the initial set-up of the most recent stage. 
 
 2. 
-As a player If I want to create my own map, I will press "E" before start the game to go to map editing page. By clicking left button of mouse, I can choose where I want to put on the map. When I click the left button of the mouse the objects(game characters) will be changed as its sequence, (building, bull, barn, player, arrived bull, player on barn). After I finished editing the map, press 'C' to convert map to array. Copy array on the screen and open maps.js using Wordpad paste it right after "//paste edited map here".
+As a player If I want to create my own map, I will press "E" before start the game to go to map editing page. By clicking left button of mouse, I can choose where I want to put the objects(game characters) on the map. When I click the left button of the mouse, the objects(game characters) will be changed as its sequence(building, bull, barn, player, arrived bull, player on barn).
 
 3.
 As a player who wants to turn music on or off , I will click "play" and "pause" button on the top-right side of page. The music will be started automatically when game is started.
