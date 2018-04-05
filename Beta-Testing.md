@@ -7,7 +7,7 @@ As a player If I want to create my own map, I will press "e" before start the ga
 3.
 As a player who wants to turn on or off music, I will click play and pause button on the top-right side of page. The music will be started automatically when game is started.
 
-4. Scoreboard
+4. 
 As a player who wants to compare my score with others, The step will be counted until I pass all the stages. I can go the scoreboard page by clicking "scoreboard" button under the instruction. I can register my name and counted steps to compare with others by using "register" button on the button.
 
 Testing procedure
