@@ -19,3 +19,15 @@ we can choose the item to put as sequence(building, bull, barn, player, arrived 
 
 Expected Outcome:
 After following the testing procedure, and press 's' to start the game the page should now show result of your work. To verify whether this map works, move your character by using → ← ↑ ↓ and clear the stage. If you clear it the next stage which was the first stage before you make new one will be show up.
+
+Testing procedure
+Target:
+The target is to test the process of turn on or off background music.
+
+Testing Procedure:
+On the game page, play or pause button is located on the top-right side of page. The background music is played automatically if you start the game. 
+
+Click that button  
+
+Expected Outcome:
+After following the testing procedure, the music will be stopped. Actually, it depends on your current state. In other words, if the music is played, it will be stopped by clicking the button. If the music is not played, it will be played.
