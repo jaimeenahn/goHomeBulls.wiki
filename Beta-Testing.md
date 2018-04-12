@@ -25,11 +25,11 @@ As a player who wants to compare my score with others, I can register my name ba
 * Target:
     * The target is to test the reset function as the player playing the game.
 * Testing Procedure:
-    * On the gaming page, the green box is located on the middle of the screen. Then press "S" to start the game. After the game has been stuck which mean the "Bull" can not be move anymore or you just want to replay current stage press "R" to reset the game and re-start the recent stage of the game.
+    * On the gaming page, the green box is located in the middle of the screen. Then press "S" to start the game. After the game has been stuck which mean the "Bull" cannot be move anymore or you just want to replay current stage press "R" to reset the game and re-start the recent stage of the game.
 
 * Expected Outcome:
     * After following the testing procedure the bulls and the man will be moved to their initial position, and then you can start the stage again. 
 
 * Expected Outcome:
-After following the testing procedure, the music will be stopped if the music is played. On the other hand, doing the testing procedure when music is not played, it will be played again.
+    * After following the testing procedure, the music will be stopped if the music is played. On the other hand, doing the testing procedure when music is not played, it will be played again.
 
