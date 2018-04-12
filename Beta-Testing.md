@@ -1,3 +1,4 @@
+###Use Cases
 1. 
 As a player who wants to turn music on or off , I will click "play" or "pause" button on the top-right side of page. The music will be started or stopped after the game started.
 
