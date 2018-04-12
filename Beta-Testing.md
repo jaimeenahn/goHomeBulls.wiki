@@ -7,10 +7,10 @@ As a player who wants to reset game, I will press "R" when the game is running t
 3.
 As a player If I want to create my own map, I will press "E" before start the game to go to map editing page. By clicking left button of mouse, I can choose where I want to put the objects(game characters) on the map. When I click the left button of the mouse, the objects(game characters) will be changed as its sequence(building, bull, barn, player, arrived bull, player on barn).
 
-4. 
+4. #change
 As a player who wants to compare my score with others, I can register my name based on counted steps which means how many movements I made to clear all stages and compare with others by pressing "register" button on the bottom of instruction. The name will be sorted according ascending order.
 
-Testing procedure 1
+Testing procedure 1 (#change)
 
 Target:
 The target is to test music on/off button.
